@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+
+{% block "contend" %}
+    <div class="container">
+        <h2 class="text-center mt-3">View School</h2>
+        <table class="table table-bordered table-primary mt-5">
+            <tr>
+               <th>School</th>
+               <th>Principal</th>
+               <th>Location</th>
+            </tr>
+            <tr>
+                <td>{{ school.name }}</td>
+                <td>{{ school.principal }}</td>
+                <td>{{ school.location }}</td>
+            </tr>
+        </table>
+    </div>
+{% endblock %}
